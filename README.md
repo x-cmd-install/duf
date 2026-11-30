@@ -54,12 +54,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 1 | 10 | 0 | 1 | 0 |
-| last60d | 2026-09-30 | 0 | 1 | 10 | 0 | 1 | 0 |
-| 90d | 2026-08-31 | 0 | 1 | 13 | 1 | 2 | 0 |
-| last180d | 2026-06-02 | 0 | 1 | 15 | 3 | 2 | 0 |
-| 360d | 2025-12-04 | 0 | 3 | 23 | 4 | 6 | 0 |
-| last720d | 2024-12-09 | 2 | 26 | 29 | 6 | 13 | 56 |
+| 30d | 2026-10-31 | 0 | 1 | 10 | 0 | 0 | 5 |
+| last60d | 2026-10-01 | 0 | 1 | 10 | 0 | 1 | 5 |
+| 90d | 2026-09-01 | 0 | 1 | 13 | 1 | 2 | 5 |
+| last180d | 2026-06-03 | 0 | 1 | 15 | 3 | 2 | 5 |
+| 360d | 2025-12-05 | 0 | 3 | 23 | 4 | 6 | 6 |
+| last720d | 2024-12-10 | 2 | 26 | 29 | 6 | 13 | 56 |
 
 ## Release assets
 
@@ -107,25 +107,6 @@ Lowest-scoring checks:
 | [duf_0.9.1_windows_i386.zip](https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_windows_i386.zip) | 1.3 MiB | `native/win/x64` |
 | [duf_0.9.1_windows_x86_64.zip](https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_windows_x86_64.zip) | 1.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **80** distros on [repology.org](https://repology.org/project/duf). **48** are ✅ on the latest upstream release, **27** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.9.1` | ✅ latest |
-| Debian 14 | `0.9.1` | ✅ latest |
-| Debian 13 | `0.8.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.9.1` | ✅ latest |
-| Ubuntu 24.04 LTS | `0.8.1` | ⚠️ outdated |
-| Arch | `0.9.1` | ✅ latest |
-| Homebrew | `0.9.1` | ✅ latest |
-| Fedora rawhide | `0.9.1` | ✅ latest |
-| Nix unstable | `0.9.1` | ✅ latest |
-| Void | `0.9.1` | ✅ latest |
-| Alpine edge | `0.9.1` | ✅ latest |
-| openSUSE Tumbleweed | `0.9.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for duf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `duf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -135,4 +116,4 @@ Install metadata for duf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:14:58Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:25:22Z._
