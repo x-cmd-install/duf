@@ -44,22 +44,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,433 · **Forks**: 488 · **Open issues**: 147 · **Contributors**: 37
+- **Stars**: 15,431 · **Forks**: 489 · **Open issues**: 147 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 134 · **Open PRs**: 44 · **Closed issues**: 92 · **Open issues**: 55 · **Commits**: 287
+- **Releases**: 14 · **Merged PRs**: 134 · **Open PRs**: 45 · **Closed issues**: 92 · **Open issues**: 55 · **Commits**: 287
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 10 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 1 | 16 | 0 | 1 | 5 |
-| 90d | 2026-09-24 | 0 | 1 | 19 | 0 | 2 | 5 |
-| last180d | 2026-06-26 | 0 | 1 | 22 | 2 | 2 | 5 |
-| 360d | 2025-12-28 | 0 | 3 | 29 | 4 | 6 | 6 |
-| last720d | 2025-01-02 | 2 | 26 | 35 | 6 | 13 | 56 |
+| 30d | 2026-11-24 | 0 | 0 | 10 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 1 | 17 | 0 | 1 | 5 |
+| 90d | 2026-09-25 | 0 | 1 | 20 | 0 | 2 | 5 |
+| last180d | 2026-06-27 | 0 | 1 | 23 | 2 | 2 | 5 |
+| 360d | 2025-12-29 | 0 | 3 | 30 | 4 | 6 | 6 |
+| last720d | 2025-01-03 | 2 | 26 | 36 | 6 | 13 | 56 |
 
 ## Release assets
 
@@ -116,4 +116,4 @@ Install metadata for duf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:25:55Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:41:08Z._
