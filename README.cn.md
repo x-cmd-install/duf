@@ -44,22 +44,22 @@ x install duf
 
 ## 流行度
 
-- **Star**: 15,434 · **Fork**: 487 · **开放 issue**: 147 · **贡献者**: 37
+- **Star**: 15,436 · **Fork**: 489 · **开放 issue**: 147 · **贡献者**: 37
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 134 · **开放 PR**: 45 · **已关闭 issue**: 92 · **开放 issue**: 55 · **提交数**: 287
+- **发布数**: 14 · **已合并 PR**: 134 · **开放 PR**: 47 · **已关闭 issue**: 92 · **开放 issue**: 55 · **提交数**: 287
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 10 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 0 | 1 | 17 | 0 | 1 | 5 |
-| 90d | 2026-09-27 | 0 | 1 | 18 | 0 | 2 | 5 |
-| last180d | 2026-06-29 | 0 | 1 | 23 | 2 | 2 | 5 |
-| 360d | 2025-12-31 | 0 | 3 | 30 | 4 | 6 | 6 |
-| last720d | 2025-01-05 | 2 | 26 | 36 | 6 | 12 | 56 |
+| 30d | 2026-11-27 | 0 | 0 | 12 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 0 | 1 | 19 | 0 | 1 | 5 |
+| 90d | 2026-09-28 | 0 | 1 | 20 | 0 | 2 | 5 |
+| last180d | 2026-06-30 | 0 | 1 | 25 | 2 | 2 | 5 |
+| 360d | 2026-01-01 | 0 | 3 | 32 | 4 | 6 | 6 |
+| last720d | 2025-01-06 | 2 | 26 | 38 | 6 | 12 | 56 |
 
 ## Release 资产
 
@@ -107,6 +107,25 @@ x install duf
 | [duf_0.9.1_windows_i386.zip](https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_windows_i386.zip) | 1.3 MiB | `native/win/x64` |
 | [duf_0.9.1_windows_x86_64.zip](https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_windows_x86_64.zip) | 1.3 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/duf) 上共有 **79** 个发行版报告此项目。**47** 个 ✅ 已是最新上游版本，**26** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.9.1` | ✅ latest |
+| Debian 14 | `0.9.1` | ✅ latest |
+| Debian 13 | `0.8.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.9.1` | ✅ latest |
+| Ubuntu 24.04 LTS | `0.8.1` | ⚠️ outdated |
+| Arch | `0.9.1` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `0.9.1` | ✅ latest |
+| Nix unstable | `0.9.1` | ✅ latest |
+| Void | `0.9.1` | ✅ latest |
+| Alpine edge | `0.9.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.9.1` | ✅ latest |
+
 ## 改进这些数据
 
 duf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `duf` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -116,4 +135,4 @@ duf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:30:04Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:20:52Z._
