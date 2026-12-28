@@ -44,22 +44,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,436 · **Forks**: 489 · **Open issues**: 147 · **Contributors**: 37
+- **Stars**: 15,439 · **Forks**: 489 · **Open issues**: 148 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 134 · **Open PRs**: 47 · **Closed issues**: 92 · **Open issues**: 55 · **Commits**: 287
+- **Releases**: 14 · **Merged PRs**: 134 · **Open PRs**: 47 · **Closed issues**: 92 · **Open issues**: 56 · **Commits**: 287
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 12 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 1 | 19 | 0 | 1 | 5 |
-| 90d | 2026-09-28 | 0 | 1 | 20 | 0 | 2 | 5 |
-| last180d | 2026-06-30 | 0 | 1 | 25 | 2 | 2 | 5 |
-| 360d | 2026-01-01 | 0 | 3 | 32 | 4 | 6 | 6 |
-| last720d | 2025-01-06 | 2 | 26 | 38 | 6 | 12 | 56 |
+| 30d | 2026-11-28 | 0 | 0 | 9 | 0 | 1 | 0 |
+| last60d | 2026-10-29 | 0 | 1 | 19 | 0 | 2 | 5 |
+| 90d | 2026-09-29 | 0 | 1 | 19 | 0 | 2 | 5 |
+| last180d | 2026-07-01 | 0 | 1 | 25 | 2 | 3 | 5 |
+| 360d | 2026-01-02 | 0 | 3 | 32 | 4 | 7 | 6 |
+| last720d | 2025-01-07 | 2 | 26 | 38 | 6 | 13 | 56 |
 
 ## Release assets
 
@@ -107,25 +107,6 @@ Lowest-scoring checks:
 | [duf_0.9.1_windows_i386.zip](https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_windows_i386.zip) | 1.3 MiB | `native/win/x64` |
 | [duf_0.9.1_windows_x86_64.zip](https://github.com/muesli/duf/releases/download/v0.9.1/duf_0.9.1_windows_x86_64.zip) | 1.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **79** distros on [repology.org](https://repology.org/project/duf). **47** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.9.1` | ✅ latest |
-| Debian 14 | `0.9.1` | ✅ latest |
-| Debian 13 | `0.8.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.9.1` | ✅ latest |
-| Ubuntu 24.04 LTS | `0.8.1` | ⚠️ outdated |
-| Arch | `0.9.1` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `0.9.1` | ✅ latest |
-| Nix unstable | `0.9.1` | ✅ latest |
-| Void | `0.9.1` | ✅ latest |
-| Alpine edge | `0.9.1` | ✅ latest |
-| openSUSE Tumbleweed | `0.9.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for duf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `duf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -135,4 +116,4 @@ Install metadata for duf lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:20:50Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:15:03Z._
